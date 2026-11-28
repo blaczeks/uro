@@ -1,0 +1,6 @@
+1. Dodaj własne zdjęcie o nazwie uro.png do folderu obok index.html.
+2. Otwórz index.html w przeglądarce, aby sprawdzić stronę.
+3. Na github.com utwórz publiczne repozytorium, np. urodziny.
+4. Wgraj index.html oraz uro.png do głównego katalogu repozytorium.
+5. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+6. Skopiuj opublikowany adres strony i wygeneruj dla niego kod QR.
